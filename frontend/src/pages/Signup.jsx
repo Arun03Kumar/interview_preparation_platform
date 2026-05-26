@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { registerUser } from "../services/authService";
-import "../styles/auth.css";
 
 function Signup() {
   const [formData, setFormData] = useState({
